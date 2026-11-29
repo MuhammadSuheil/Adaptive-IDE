@@ -80,7 +80,10 @@ async function appFixture({ confirm = true, review = false, storage = new Map(),
     sessionStorage: { getItem: key => storage.get(key) || null, setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key) },
     fetch, console, Date, setInterval: fn => { intervals.add(fn); return fn; }, clearInterval: fn => intervals.delete(fn),
   });
-  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'public', 'app.js'), 'utf8'), context);
+  // Load every frontend module in the same order as index.html's <script> tags.
+  for (const [, src] of html.matchAll(/<script src="\/([^"?]+)(?:\?[^"]*)?"><\/script>/g)) {
+    vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'public', src), 'utf8'), context, { filename: src });
+  }
   await flush();
   async function start() { elements.get('set-select').value = 'demo'; await elements.get('start-btn').click(); await flush(); }
   return { elements, calls, state, storage, intervals, start };

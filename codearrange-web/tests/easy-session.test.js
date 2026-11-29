@@ -15,6 +15,7 @@ const sets = ['easy-1', 'easy-2', 'easy-3', 'easy-4'];
 async function session(t, review) {
   const directory = await fs.mkdtemp(path.join(os.tmpdir(), 'codearrange-easy-'));
   await fs.copyFile(path.join(project, 'server.js'), path.join(directory, 'server.js'));
+  await fs.cp(path.join(project, 'server'), path.join(directory, 'server'), { recursive: true });
   await fs.cp(path.join(project, 'puzzles'), path.join(directory, 'puzzles'), { recursive: true });
   await fs.mkdir(path.join(directory, 'sessions', 'sensor_mock'), { recursive: true });
   const listener = net.createServer();

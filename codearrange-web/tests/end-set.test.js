@@ -14,6 +14,7 @@ async function fixture(t, review = false) {
   const sensor = path.join(root, 'sessions', 'sensor_test');
   await fs.mkdir(sensor, { recursive: true });
   await fs.copyFile(path.join(__dirname, '..', 'server.js'), path.join(root, 'server.js'));
+  await fs.cp(path.join(__dirname, '..', 'server'), path.join(root, 'server'), { recursive: true });
   for (const set of ['demo', 'medium']) {
     await fs.mkdir(path.join(root, 'puzzles', set), { recursive: true });
     await fs.writeFile(path.join(root, 'puzzles', set, '1_q1.json'), JSON.stringify({

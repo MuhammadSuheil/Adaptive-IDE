@@ -78,7 +78,7 @@ browser.
   against the solution kept only in the server's copy of the puzzle
   file.
 - **Drag and drop** is implemented in plain JavaScript
-  (`public/app.js`) using the browser's native HTML5 drag events, with
+  (`public/js/tiles.js`) using the browser's native HTML5 drag events, with
   a standard "live reorder on dragover" pattern: the dragged line is
   physically moved in the DOM as you drag over a list, found each time
   via a `.dragging` CSS class rather than tracked in separate JS
@@ -501,7 +501,17 @@ which isn't part of either accepted solution).
 ## Project layout
 
 ```
-server.js              HTTP server: CLI args, static files + puzzle API + attempt logging (no dependencies)
+server.js              entry point: loads server/config.js first, then starts the HTTP server (no dependencies)
+server/
+  config.js            port, paths, CLI argument parsing/validation, MIME types, log + sensor-session locations
+  state.js             shared mutable server state (active set, set session, research session, session timer)
+  puzzles.js           puzzle + puzzle-set loading, master_config.json, shuffling, disambiguation tags
+  grading.js           grading a submitted order against the accepted solutions
+  attempt-log.js       CSV attempt logs: cross-process lock, legacy upgrade, attempt rows, ratings
+  research-events.js   research event markers written to the linked sensor session folder
+  session.js           set-session lifecycle: state, closing a set, pausing/resuming the timer
+  http-utils.js        sendJson / sendFile / readJsonBody
+  router.js            request handler: every /api route plus static files
 package.json
 scripts/
   create-puzzle.js      CLI helper: scaffold a puzzle JSON from a .java file
@@ -513,7 +523,19 @@ logs/<set-name>.csv     set-specific attempt log (e.g. logs/exam-set-a.csv)
 public/
   index.html
   styles.css
-  app.js                start screen (locked name + set picker), timer, drag-and-drop, finish/try-again flow
+  app.js                entry point: loads /api/config and initialises the app (loaded last)
+  js/                   browser modules sharing the window.CodeArrange namespace, loaded in index.html order
+    dom.js              DOM element references
+    state.js            shared client state
+    theme.js            light/dark mode
+    render.js           type/mode labels, rich text (description + explanation), time formatting
+    storage.js          per-puzzle cache + sessionStorage resume after refresh
+    research.js         research session controls: event markers, end set, end study
+    rating.js           difficulty rating dialog (review mode)
+    timer.js            set timer and time-limit handling
+    tiles.js            code tiles, click-to-move, drag-and-drop
+    navigation.js       puzzle/set lists, Prev/Next/Try Again, start set, back to start screen
+    attempt.js          attempt lifecycle: load, resume, submit
 ```
 
 ## Ideas for extending it
