@@ -1,0 +1,2972 @@
+[
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 412,
+    "train_participants": 4,
+    "test_windows": 227,
+    "fit_seconds": 0.36912889999803156,
+    "single_window_ms": 18.31936000380665,
+    "hrv_mae": 1.2545316529230508,
+    "eye_mae": 3.7902548562998444,
+    "weight_label_change_fraction": 0.30837004405286345,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.835822313978662,
+    "exact_agreement": 0.8766519823788547,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.12334801762114538,
+    "score_mae": 1.814874046216091,
+    "balanced_recall": 0.8263919413919414,
+    "recall": {
+      "Low": 0.95,
+      "Mid low": 0.7678571428571429,
+      "Mid": 0.9807692307692307,
+      "Mid high": 0.6,
+      "High": 0.8333333333333334
+    },
+    "confusion_matrix": [
+      [
+        76,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        43,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        20
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 412,
+    "train_participants": 4,
+    "test_windows": 227,
+    "fit_seconds": 3.5723700000089593,
+    "single_window_ms": 29.54827999928966,
+    "hrv_mae": 0.1631669406912663,
+    "eye_mae": 1.3303512172298824,
+    "weight_label_change_fraction": 0.3039647577092511,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9702680350097616,
+    "exact_agreement": 0.9691629955947136,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.030837004405286344,
+    "score_mae": 0.5540599885271539,
+    "balanced_recall": 0.9723809523809523,
+    "recall": {
+      "Low": 0.975,
+      "Mid low": 0.9285714285714286,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 0.9583333333333334
+    },
+    "confusion_matrix": [
+      [
+        78,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        52,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        23
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 412,
+    "train_participants": 4,
+    "test_windows": 227,
+    "fit_seconds": 0.9817385000060312,
+    "single_window_ms": 18.903460004366934,
+    "hrv_mae": 0.29895184455049584,
+    "eye_mae": 0.8240501537951556,
+    "weight_label_change_fraction": 0.2775330396475771,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9846907187482412,
+    "exact_agreement": 0.9779735682819384,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.022026431718061675,
+    "score_mae": 0.4051204603628041,
+    "balanced_recall": 0.9832142857142857,
+    "recall": {
+      "Low": 0.9875,
+      "Mid low": 0.9285714285714286,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        79,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        52,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 1854,
+    "train_participants": 11,
+    "test_windows": 227,
+    "fit_seconds": 4.485955999989528,
+    "single_window_ms": 18.131340004038066,
+    "hrv_mae": 0.9585966220891755,
+    "eye_mae": 2.4549431682629077,
+    "weight_label_change_fraction": 0.28193832599118945,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.8965007812496447,
+    "exact_agreement": 0.920704845814978,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.07929515418502203,
+    "score_mae": 1.090732344578939,
+    "balanced_recall": 0.8892490842490842,
+    "recall": {
+      "Low": 0.975,
+      "Mid low": 0.8571428571428571,
+      "Mid": 0.9807692307692307,
+      "Mid high": 0.8,
+      "High": 0.8333333333333334
+    },
+    "confusion_matrix": [
+      [
+        78,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        48,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        51,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        20
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 1854,
+    "train_participants": 11,
+    "test_windows": 227,
+    "fit_seconds": 11.430863799992949,
+    "single_window_ms": 30.069240008015186,
+    "hrv_mae": 0.04385807815307865,
+    "eye_mae": 0.21380511607400887,
+    "weight_label_change_fraction": 0.29515418502202645,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9862490301211915,
+    "exact_agreement": 0.9911894273127754,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.00881057268722467,
+    "score_mae": 0.09313087942421061,
+    "balanced_recall": 0.9880952380952381,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9821428571428571,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 0.9583333333333334
+    },
+    "confusion_matrix": [
+      [
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        55,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        23
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 1854,
+    "train_participants": 11,
+    "test_windows": 227,
+    "fit_seconds": 0.8168876999989152,
+    "single_window_ms": 18.45108000561595,
+    "hrv_mae": 0.18777806646748102,
+    "eye_mae": 0.5697949065935841,
+    "weight_label_change_fraction": 0.27312775330396477,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9848236335894119,
+    "exact_agreement": 0.986784140969163,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.013215859030837005,
+    "score_mae": 0.26627967937691005,
+    "balanced_recall": 0.989010989010989,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9642857142857143,
+      "Mid": 0.9807692307692307,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        54,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 2879,
+    "train_participants": 15,
+    "test_windows": 227,
+    "fit_seconds": 10.697558399988338,
+    "single_window_ms": 17.355820001102984,
+    "hrv_mae": 0.9744368423172942,
+    "eye_mae": 1.5780769077300372,
+    "weight_label_change_fraction": 0.29955947136563876,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9219742361937293,
+    "exact_agreement": 0.9427312775330396,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.05726872246696035,
+    "score_mae": 0.8266443963318242,
+    "balanced_recall": 0.9187728937728938,
+    "recall": {
+      "Low": 0.95,
+      "Mid low": 0.9464285714285714,
+      "Mid": 0.9807692307692307,
+      "Mid high": 0.8,
+      "High": 0.9166666666666666
+    },
+    "confusion_matrix": [
+      [
+        76,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        53,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        22
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 2879,
+    "train_participants": 15,
+    "test_windows": 227,
+    "fit_seconds": 17.751515799958725,
+    "single_window_ms": 30.028080008924007,
+    "hrv_mae": 0.03266354244656659,
+    "eye_mae": 0.11279031216723871,
+    "weight_label_change_fraction": 0.29515418502202645,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.05283632268700971,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        56,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "fold_id": "F001",
+    "held_out_participant_id": "Andrean",
+    "train_windows": 2879,
+    "train_participants": 15,
+    "test_windows": 227,
+    "fit_seconds": 0.9068926000036299,
+    "single_window_ms": 18.472499994095415,
+    "hrv_mae": 0.20057991096473446,
+    "eye_mae": 0.4249754564249083,
+    "weight_label_change_fraction": 0.28634361233480177,
+    "reference_weight_label_change_fraction": 0.29515418502202645,
+    "macro_f1_agreement": 0.9855011400851259,
+    "exact_agreement": 0.986784140969163,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.013215859030837005,
+    "score_mae": 0.2169877547523026,
+    "balanced_recall": 0.989010989010989,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9642857142857143,
+      "Mid": 0.9807692307692307,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        80,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        54,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        51,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        24
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 431,
+    "train_participants": 4,
+    "test_windows": 208,
+    "fit_seconds": 0.2601330000325106,
+    "single_window_ms": 17.49524000333622,
+    "hrv_mae": 0.8053514386861615,
+    "eye_mae": 3.3196999322880965,
+    "weight_label_change_fraction": 0.3557692307692308,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9058548436878759,
+    "exact_agreement": 0.9134615384615384,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.08653846153846154,
+    "score_mae": 1.3242435174712501,
+    "balanced_recall": 0.8936611135062131,
+    "recall": {
+      "Low": 0.9423076923076923,
+      "Mid low": 0.9245283018867925,
+      "Mid": 0.9365079365079365,
+      "Mid high": 0.782608695652174,
+      "High": 0.8823529411764706
+    },
+    "confusion_matrix": [
+      [
+        49,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        49,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        59,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        15
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 431,
+    "train_participants": 4,
+    "test_windows": 208,
+    "fit_seconds": 3.655083499965258,
+    "single_window_ms": 30.1936800009571,
+    "hrv_mae": 0.12969399537022738,
+    "eye_mae": 0.8206474348492314,
+    "weight_label_change_fraction": 0.36538461538461536,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9714956295556967,
+    "exact_agreement": 0.9711538461538461,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.028846153846153848,
+    "score_mae": 0.3545034223041571,
+    "balanced_recall": 0.9728902671478554,
+    "recall": {
+      "Low": 0.9615384615384616,
+      "Mid low": 0.9622641509433962,
+      "Mid": 0.9841269841269841,
+      "Mid high": 0.9565217391304348,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        50,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        51,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        62,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        22,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 431,
+    "train_participants": 4,
+    "test_windows": 208,
+    "fit_seconds": 0.6332190000102855,
+    "single_window_ms": 18.89231998939067,
+    "hrv_mae": 0.1680627872120198,
+    "eye_mae": 0.7041633554275395,
+    "weight_label_change_fraction": 0.36538461538461536,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9787374214286986,
+    "exact_agreement": 0.9807692307692307,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.019230769230769232,
+    "score_mae": 0.31330918619072395,
+    "balanced_recall": 0.9798384552281189,
+    "recall": {
+      "Low": 0.9615384615384616,
+      "Mid low": 0.9811320754716981,
+      "Mid": 1.0,
+      "Mid high": 0.9565217391304348,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        50,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        52,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        22,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 1858,
+    "train_participants": 11,
+    "test_windows": 208,
+    "fit_seconds": 3.9982705999864265,
+    "single_window_ms": 17.547200003173202,
+    "hrv_mae": 0.6885094166268557,
+    "eye_mae": 1.354461361909073,
+    "weight_label_change_fraction": 0.35096153846153844,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9592417765447305,
+    "exact_agreement": 0.9519230769230769,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.04807692307692308,
+    "score_mae": 0.676575761979874,
+    "balanced_recall": 0.958394909256271,
+    "recall": {
+      "Low": 0.9615384615384616,
+      "Mid low": 0.9056603773584906,
+      "Mid": 0.9682539682539683,
+      "Mid high": 0.9565217391304348,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        50,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        48,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        61,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        22,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 1858,
+    "train_participants": 11,
+    "test_windows": 208,
+    "fit_seconds": 11.518158700026106,
+    "single_window_ms": 30.2931800018996,
+    "hrv_mae": 0.04356217461205788,
+    "eye_mae": 0.2462497617756586,
+    "weight_label_change_fraction": 0.3701923076923077,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9961890935486798,
+    "exact_agreement": 0.9951923076923077,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.004807692307692308,
+    "score_mae": 0.10872469266819805,
+    "balanced_recall": 0.9961538461538462,
+    "recall": {
+      "Low": 0.9807692307692307,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        51,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        53,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 1858,
+    "train_participants": 11,
+    "test_windows": 208,
+    "fit_seconds": 0.8439708999940194,
+    "single_window_ms": 22.440659999847412,
+    "hrv_mae": 0.19496446699643644,
+    "eye_mae": 0.5550658839399115,
+    "weight_label_change_fraction": 0.3701923076923077,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9817104908393854,
+    "exact_agreement": 0.9759615384615384,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.02403846153846154,
+    "score_mae": 0.26162805129709504,
+    "balanced_recall": 0.981513350381275,
+    "recall": {
+      "Low": 0.9423076923076923,
+      "Mid low": 0.9811320754716981,
+      "Mid": 0.9841269841269841,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        49,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        52,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        62,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 2878,
+    "train_participants": 15,
+    "test_windows": 208,
+    "fit_seconds": 11.439107800018974,
+    "single_window_ms": 28.599620005115867,
+    "hrv_mae": 0.6968821399315441,
+    "eye_mae": 1.4862155556920342,
+    "weight_label_change_fraction": 0.34615384615384615,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9573095297367142,
+    "exact_agreement": 0.9519230769230769,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.04807692307692308,
+    "score_mae": 0.7017409066649927,
+    "balanced_recall": 0.9577959275252139,
+    "recall": {
+      "Low": 0.9615384615384616,
+      "Mid low": 0.8867924528301887,
+      "Mid": 0.9841269841269841,
+      "Mid high": 0.9565217391304348,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        50,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        47,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        62,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        22,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 2878,
+    "train_participants": 15,
+    "test_windows": 208,
+    "fit_seconds": 20.44624089996796,
+    "single_window_ms": 31.382260005921125,
+    "hrv_mae": 0.03823456684815082,
+    "eye_mae": 0.10656691816248773,
+    "weight_label_change_fraction": 0.3701923076923077,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9961890935486798,
+    "exact_agreement": 0.9951923076923077,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.004807692307692308,
+    "score_mae": 0.052771379601681205,
+    "balanced_recall": 0.9961538461538462,
+    "recall": {
+      "Low": 0.9807692307692307,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        51,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        53,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        63,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "fold_id": "F005",
+    "held_out_participant_id": "Fabian",
+    "train_windows": 2878,
+    "train_participants": 15,
+    "test_windows": 208,
+    "fit_seconds": 0.8787468000082299,
+    "single_window_ms": 18.2413800037466,
+    "hrv_mae": 0.16489296077398444,
+    "eye_mae": 0.49164312451389647,
+    "weight_label_change_fraction": 0.375,
+    "reference_weight_label_change_fraction": 0.375,
+    "macro_f1_agreement": 0.9854964207905385,
+    "exact_agreement": 0.9807692307692307,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.019230769230769232,
+    "score_mae": 0.2313688624218971,
+    "balanced_recall": 0.9853595042274288,
+    "recall": {
+      "Low": 0.9615384615384616,
+      "Mid low": 0.9811320754716981,
+      "Mid": 0.9841269841269841,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        50,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        52,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        62,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        23,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        17
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 503,
+    "train_participants": 4,
+    "test_windows": 136,
+    "fit_seconds": 0.3375960999983363,
+    "single_window_ms": 17.102379992138594,
+    "hrv_mae": 1.3775567861790905,
+    "eye_mae": 11.276149113135979,
+    "weight_label_change_fraction": 0.15441176470588236,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.6828806959560849,
+    "exact_agreement": 0.7426470588235294,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.25735294117647056,
+    "score_mae": 4.493946335364987,
+    "balanced_recall": 0.7012603324006447,
+    "recall": {
+      "Low": 0.8235294117647058,
+      "Mid low": 0.5652173913043478,
+      "Mid": 0.7727272727272727,
+      "Mid high": 0.5,
+      "High": 0.8448275862068966
+    },
+    "confusion_matrix": [
+      [
+        14,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        13,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        17,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        8,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        9,
+        49
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 503,
+    "train_participants": 4,
+    "test_windows": 136,
+    "fit_seconds": 3.9681503999745473,
+    "single_window_ms": 31.08861999353394,
+    "hrv_mae": 0.2875344497549004,
+    "eye_mae": 1.232127219773848,
+    "weight_label_change_fraction": 0.22058823529411764,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.9779710144927536,
+    "exact_agreement": 0.9852941176470589,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.014705882352941176,
+    "score_mae": 0.5691323534875159,
+    "balanced_recall": 0.975,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 0.875,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        23,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 503,
+    "train_participants": 4,
+    "test_windows": 136,
+    "fit_seconds": 0.6713712000055239,
+    "single_window_ms": 18.318779999390244,
+    "hrv_mae": 0.25719846261950197,
+    "eye_mae": 1.1889921227275029,
+    "weight_label_change_fraction": 0.19852941176470587,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.9715194015895279,
+    "exact_agreement": 0.9779411764705882,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.022058823529411766,
+    "score_mae": 0.5483551312113581,
+    "balanced_recall": 0.9697134387351779,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9565217391304348,
+      "Mid": 0.9545454545454546,
+      "Mid high": 0.9375,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        21,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 1875,
+    "train_participants": 11,
+    "test_windows": 136,
+    "fit_seconds": 4.429827300016768,
+    "single_window_ms": 17.347520007751882,
+    "hrv_mae": 0.8943468160362855,
+    "eye_mae": 10.123123908714993,
+    "weight_label_change_fraction": 0.19117647058823528,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.6714903224256897,
+    "exact_agreement": 0.7352941176470589,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.2647058823529412,
+    "score_mae": 3.960566800990902,
+    "balanced_recall": 0.7028196129208123,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.5217391304347826,
+      "Mid": 0.7272727272727273,
+      "Mid high": 0.4375,
+      "High": 0.8275862068965517
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        16,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        48
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 1875,
+    "train_participants": 11,
+    "test_windows": 136,
+    "fit_seconds": 11.549865300010424,
+    "single_window_ms": 29.523980000521988,
+    "hrv_mae": 0.053032137268696516,
+    "eye_mae": 0.5417908358119021,
+    "weight_label_change_fraction": 0.22058823529411764,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.9922002635046112,
+    "exact_agreement": 0.9926470588235294,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.007352941176470588,
+    "score_mae": 0.2241079997663262,
+    "balanced_recall": 0.9965517241379309,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 0.9827586206896551
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        23,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        57
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 1875,
+    "train_participants": 11,
+    "test_windows": 136,
+    "fit_seconds": 0.7912360999616794,
+    "single_window_ms": 18.87273999163881,
+    "hrv_mae": 0.27664604295192996,
+    "eye_mae": 0.6797767174382817,
+    "weight_label_change_fraction": 0.20588235294117646,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.9718171683389075,
+    "exact_agreement": 0.9779411764705882,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.022058823529411766,
+    "score_mae": 0.3157520538813099,
+    "balanced_recall": 0.9663043478260869,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9565217391304348,
+      "Mid": 1.0,
+      "Mid high": 0.875,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        14,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 2888,
+    "train_participants": 15,
+    "test_windows": 136,
+    "fit_seconds": 11.467251199996099,
+    "single_window_ms": 18.15462000668049,
+    "hrv_mae": 1.091706252612759,
+    "eye_mae": 6.5375954827950045,
+    "weight_label_change_fraction": 0.16176470588235295,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.8138098105637175,
+    "exact_agreement": 0.8602941176470589,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.13970588235294118,
+    "score_mae": 2.6194616633080954,
+    "balanced_recall": 0.8226533123812425,
+    "recall": {
+      "Low": 0.9411764705882353,
+      "Mid low": 0.8260869565217391,
+      "Mid": 0.7727272727272727,
+      "Mid high": 0.625,
+      "High": 0.9482758620689655
+    },
+    "confusion_matrix": [
+      [
+        16,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        17,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        55
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 2888,
+    "train_participants": 15,
+    "test_windows": 136,
+    "fit_seconds": 17.793778099992778,
+    "single_window_ms": 29.623620002530515,
+    "hrv_mae": 0.03768617482828502,
+    "eye_mae": 0.1155747714363384,
+    "weight_label_change_fraction": 0.22058823529411764,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.05695235658283664,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        23,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        22,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "fold_id": "F006",
+    "held_out_participant_id": "faqih",
+    "train_windows": 2888,
+    "train_participants": 15,
+    "test_windows": 136,
+    "fit_seconds": 0.8828979000099935,
+    "single_window_ms": 18.306700000539422,
+    "hrv_mae": 0.23025868286385157,
+    "eye_mae": 0.5049973712859832,
+    "weight_label_change_fraction": 0.19117647058823528,
+    "reference_weight_label_change_fraction": 0.22058823529411764,
+    "macro_f1_agreement": 0.96549027489337,
+    "exact_agreement": 0.9705882352941176,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.029411764705882353,
+    "score_mae": 0.2441638654894423,
+    "balanced_recall": 0.957213438735178,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.9565217391304348,
+      "Mid": 0.9545454545454546,
+      "Mid high": 0.875,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        21,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        58
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 628,
+    "train_participants": 4,
+    "test_windows": 11,
+    "fit_seconds": 0.46877580002183095,
+    "single_window_ms": 17.172020010184497,
+    "hrv_mae": 8.534165298750137,
+    "eye_mae": 23.094747020073953,
+    "weight_label_change_fraction": 0.5454545454545454,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.41714285714285715,
+    "exact_agreement": 0.45454545454545453,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.5454545454545454,
+    "score_mae": 6.410894003418565,
+    "balanced_recall": 0.611111111111111,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.6666666666666666,
+      "Mid": null,
+      "Mid high": 0.16666666666666666,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 628,
+    "train_participants": 4,
+    "test_windows": 11,
+    "fit_seconds": 4.523239600006491,
+    "single_window_ms": 29.42102000815794,
+    "hrv_mae": 0.29973814499958995,
+    "eye_mae": 5.357962140728052,
+    "weight_label_change_fraction": 0.7272727272727273,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.5599999999999999,
+    "exact_agreement": 0.9090909090909091,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.09090909090909091,
+    "score_mae": 1.963341969291465,
+    "balanced_recall": 0.8888888888888888,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.6666666666666666,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 628,
+    "train_participants": 4,
+    "test_windows": 11,
+    "fit_seconds": 0.6990628000348806,
+    "single_window_ms": 17.842500004917383,
+    "hrv_mae": 0.9341644949526401,
+    "eye_mae": 4.088275262546009,
+    "weight_label_change_fraction": 0.7272727272727273,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.5599999999999999,
+    "exact_agreement": 0.9090909090909091,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.09090909090909091,
+    "score_mae": 1.2116545899534261,
+    "balanced_recall": 0.8888888888888888,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.6666666666666666,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 1889,
+    "train_participants": 11,
+    "test_windows": 11,
+    "fit_seconds": 2.992963199969381,
+    "single_window_ms": 17.39724000217393,
+    "hrv_mae": 2.7265643217853186,
+    "eye_mae": 2.281499055721443,
+    "weight_label_change_fraction": 0.6363636363636364,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.5418181818181818,
+    "exact_agreement": 0.8181818181818182,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.18181818181818182,
+    "score_mae": 2.177413669307115,
+    "balanced_recall": 0.8333333333333334,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.6666666666666666,
+      "Mid": null,
+      "Mid high": 0.8333333333333334,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 1889,
+    "train_participants": 11,
+    "test_windows": 11,
+    "fit_seconds": 11.781929399992805,
+    "single_window_ms": 31.015679996926337,
+    "hrv_mae": 0.06020368361831982,
+    "eye_mae": 0.08120923149484681,
+    "weight_label_change_fraction": 0.6363636363636364,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.6,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.04283249038805114,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 1889,
+    "train_participants": 11,
+    "test_windows": 11,
+    "fit_seconds": 0.7965508999768645,
+    "single_window_ms": 19.943780009634793,
+    "hrv_mae": 0.0968295868556449,
+    "eye_mae": 0.07842211977238747,
+    "weight_label_change_fraction": 0.6363636363636364,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.6,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.07852094152652,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 2854,
+    "train_participants": 15,
+    "test_windows": 11,
+    "fit_seconds": 9.30035630002385,
+    "single_window_ms": 17.937539995182306,
+    "hrv_mae": 4.179745378442875,
+    "eye_mae": 1.8220673059698351,
+    "weight_label_change_fraction": 0.7272727272727273,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.5418181818181818,
+    "exact_agreement": 0.8181818181818182,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.18181818181818182,
+    "score_mae": 2.534851609773556,
+    "balanced_recall": 0.8333333333333334,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.6666666666666666,
+      "Mid": null,
+      "Mid high": 0.8333333333333334,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 2854,
+    "train_participants": 15,
+    "test_windows": 11,
+    "fit_seconds": 17.615405999997165,
+    "single_window_ms": 29.45035999873653,
+    "hrv_mae": 0.05752238279317561,
+    "eye_mae": 0.036166246630770095,
+    "weight_label_change_fraction": 0.6363636363636364,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.6,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.03316348672838936,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "fold_id": "F007",
+    "held_out_participant_id": "ikhsan",
+    "train_windows": 2854,
+    "train_participants": 15,
+    "test_windows": 11,
+    "fit_seconds": 0.8791492000455037,
+    "single_window_ms": 18.225439998786896,
+    "hrv_mae": 0.13998452014026697,
+    "eye_mae": 0.13869763795448986,
+    "weight_label_change_fraction": 0.6363636363636364,
+    "reference_weight_label_change_fraction": 0.6363636363636364,
+    "macro_f1_agreement": 0.6,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.11374578733545769,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": null,
+      "Mid high": 1.0,
+      "High": null
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 582,
+    "train_participants": 4,
+    "test_windows": 57,
+    "fit_seconds": 0.4051142999669537,
+    "single_window_ms": 17.04367999918759,
+    "hrv_mae": 11.902259742903295,
+    "eye_mae": 11.586457761006404,
+    "weight_label_change_fraction": 0.3333333333333333,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 0.30126259043836,
+    "exact_agreement": 0.5614035087719298,
+    "within_one_level": 0.9824561403508771,
+    "ordinal_mae": 0.45614035087719296,
+    "score_mae": 6.155600481757969,
+    "balanced_recall": 0.3598290598290598,
+    "recall": {
+      "Low": 0.0,
+      "Mid low": 0.0,
+      "Mid": 0.7222222222222222,
+      "Mid high": 1.0,
+      "High": 0.07692307692307693
+    },
+    "confusion_matrix": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        1
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 582,
+    "train_participants": 4,
+    "test_windows": 57,
+    "fit_seconds": 4.32944060000591,
+    "single_window_ms": 29.132140008732677,
+    "hrv_mae": 0.22728382181830528,
+    "eye_mae": 2.7187262621176003,
+    "weight_label_change_fraction": 0.17543859649122806,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 0.9226118359739048,
+    "exact_agreement": 0.8947368421052632,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.10526315789473684,
+    "score_mae": 1.1184150944220466,
+    "balanced_recall": 0.9290598290598291,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 0.7222222222222222,
+      "High": 0.9230769230769231
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        13,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        12
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 582,
+    "train_participants": 4,
+    "test_windows": 57,
+    "fit_seconds": 0.6939677000045776,
+    "single_window_ms": 18.461579992435873,
+    "hrv_mae": 1.8991167847955643,
+    "eye_mae": 2.365636605940631,
+    "weight_label_change_fraction": 0.15789473684210525,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 0.9225,
+    "exact_agreement": 0.8947368421052632,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.10526315789473684,
+    "score_mae": 1.161243319110796,
+    "balanced_recall": 0.9333333333333332,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 0.6666666666666666,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 1995,
+    "train_participants": 11,
+    "test_windows": 57,
+    "fit_seconds": 4.618969699949957,
+    "single_window_ms": 16.98247999884188,
+    "hrv_mae": 0.9766558337823179,
+    "eye_mae": 5.173748723213853,
+    "weight_label_change_fraction": 0.17543859649122806,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 0.8807361647361647,
+    "exact_agreement": 0.9122807017543859,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.08771929824561403,
+    "score_mae": 2.03609002653717,
+    "balanced_recall": 0.9136752136752136,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 0.8333333333333334,
+      "Mid": 0.9444444444444444,
+      "Mid high": 0.9444444444444444,
+      "High": 0.8461538461538461
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        17,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        17,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        11
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 1995,
+    "train_participants": 11,
+    "test_windows": 57,
+    "fit_seconds": 13.123905599990394,
+    "single_window_ms": 29.49164001038298,
+    "hrv_mae": 0.06252085033412133,
+    "eye_mae": 0.20066708895604965,
+    "weight_label_change_fraction": 0.12280701754385964,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.10309677850930542,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 1995,
+    "train_participants": 11,
+    "test_windows": 57,
+    "fit_seconds": 0.8338862999808043,
+    "single_window_ms": 18.252599996048957,
+    "hrv_mae": 0.1982691402011077,
+    "eye_mae": 0.8138728701902103,
+    "weight_label_change_fraction": 0.15789473684210525,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.3266655896112707,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 2993,
+    "train_participants": 15,
+    "test_windows": 57,
+    "fit_seconds": 10.92294189997483,
+    "single_window_ms": 17.615079996176064,
+    "hrv_mae": 0.9811305854017025,
+    "eye_mae": 4.44849801053687,
+    "weight_label_change_fraction": 0.19298245614035087,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 0.9118614718614719,
+    "exact_agreement": 0.8771929824561403,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.12280701754385964,
+    "score_mae": 1.7280965457002642,
+    "balanced_recall": 0.917948717948718,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 0.9444444444444444,
+      "Mid high": 0.7222222222222222,
+      "High": 0.9230769230769231
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        17,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        12
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 2993,
+    "train_participants": 15,
+    "test_windows": 57,
+    "fit_seconds": 18.4470390000497,
+    "single_window_ms": 32.74284000508487,
+    "hrv_mae": 0.05034131068880913,
+    "eye_mae": 0.13312259362451218,
+    "weight_label_change_fraction": 0.12280701754385964,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.0761409259518509,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "fold_id": "F009",
+    "held_out_participant_id": "kaka",
+    "train_windows": 2993,
+    "train_participants": 15,
+    "test_windows": 57,
+    "fit_seconds": 0.8969615999958478,
+    "single_window_ms": 24.22080000396818,
+    "hrv_mae": 0.19438040719545435,
+    "eye_mae": 0.5144712137745928,
+    "weight_label_change_fraction": 0.12280701754385964,
+    "reference_weight_label_change_fraction": 0.12280701754385964,
+    "macro_f1_agreement": 1.0,
+    "exact_agreement": 1.0,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0,
+    "score_mae": 0.25684181842161097,
+    "balanced_recall": 1.0,
+    "recall": {
+      "Low": 1.0,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  }
+]

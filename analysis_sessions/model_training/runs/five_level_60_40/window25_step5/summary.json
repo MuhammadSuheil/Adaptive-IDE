@@ -1,0 +1,551 @@
+[
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "random_forest",
+    "participant_macro_f1": 0.919237818709736,
+    "participant_score_mae": 0.05437289431035357,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 30.64543200423941,
+    "weight_label_change_fraction": 0.32902107638318956,
+    "macro_f1_agreement": 0.9986375485141632,
+    "exact_agreement": 0.9984350547730829,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.001564945226917058,
+    "score_mae": 0.055431367504905266,
+    "balanced_recall": 0.9986928104575163,
+    "recall": {
+      "Low": 0.9934640522875817,
+      "Mid low": 1.0,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        152,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        141,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        155,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "random_forest",
+    "participant_macro_f1": 0.9149276774348966,
+    "participant_score_mae": 0.1143785681512183,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 30.078744003549218,
+    "weight_label_change_fraction": 0.32902107638318956,
+    "macro_f1_agreement": 0.9929409233697821,
+    "exact_agreement": 0.9937402190923318,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.006259780907668232,
+    "score_mae": 0.1261061149323949,
+    "balanced_recall": 0.9937029421697756,
+    "recall": {
+      "Low": 0.9934640522875817,
+      "Mid low": 0.9929078014184397,
+      "Mid": 1.0,
+      "Mid high": 1.0,
+      "High": 0.9821428571428571
+    },
+    "confusion_matrix": [
+      [
+        152,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        155,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        110
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "gradient_boosting",
+    "participant_macro_f1": 0.907670258553541,
+    "participant_score_mae": 0.24976926313862116,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 19.592172000557184,
+    "weight_label_change_fraction": 0.32869215742863817,
+    "macro_f1_agreement": 0.9830886517104052,
+    "exact_agreement": 0.9827856025039123,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.017214397496087636,
+    "score_mae": 0.2774492491093062,
+    "balanced_recall": 0.9826958222178053,
+    "recall": {
+      "Low": 0.9803921568627451,
+      "Mid low": 0.9716312056737588,
+      "Mid": 0.9870967741935484,
+      "Mid high": 0.9743589743589743,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        150,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        137,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        153,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        76,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "gradient_boosting",
+    "participant_macro_f1": 0.9072975671538067,
+    "participant_score_mae": 0.21262161768414214,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 19.493364000227302,
+    "weight_label_change_fraction": 0.32233814736610655,
+    "macro_f1_agreement": 0.9828347368487316,
+    "exact_agreement": 0.9827856025039123,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.017214397496087636,
+    "score_mae": 0.22923069910768906,
+    "balanced_recall": 0.9827126891796439,
+    "recall": {
+      "Low": 0.9869281045751634,
+      "Mid low": 0.9716312056737588,
+      "Mid": 0.9806451612903225,
+      "Mid high": 0.9743589743589743,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        151,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        137,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        152,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        76,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "gradient_boosting",
+    "participant_macro_f1": 0.8834895083532934,
+    "participant_score_mae": 0.7279365373658218,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 18.48372799810022,
+    "weight_label_change_fraction": 0.3453229061823462,
+    "macro_f1_agreement": 0.9674881297038521,
+    "exact_agreement": 0.9702660406885759,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.0297339593114241,
+    "score_mae": 0.48705167880058664,
+    "balanced_recall": 0.964346210264899,
+    "recall": {
+      "Low": 0.9803921568627451,
+      "Mid low": 0.950354609929078,
+      "Mid": 0.9935483870967742,
+      "Mid high": 0.8974358974358975,
+      "High": 1.0
+    },
+    "confusion_matrix": [
+      [
+        150,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        134,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        154,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        70,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        112
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "random_forest",
+    "participant_macro_f1": 0.8804693030064232,
+    "participant_score_mae": 0.9118905656064678,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 29.876748002134264,
+    "weight_label_change_fraction": 0.3585297864303879,
+    "macro_f1_agreement": 0.9622546345998018,
+    "exact_agreement": 0.9655712050078247,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.03442879499217527,
+    "score_mae": 0.5669119739491293,
+    "balanced_recall": 0.9594675921509866,
+    "recall": {
+      "Low": 0.9738562091503268,
+      "Mid low": 0.950354609929078,
+      "Mid": 0.9935483870967742,
+      "Mid high": 0.8974358974358975,
+      "High": 0.9821428571428571
+    },
+    "confusion_matrix": [
+      [
+        149,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        134,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        154,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        70,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        110
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "all_data",
+    "model": "svm",
+    "participant_macro_f1": 0.8293546460347629,
+    "participant_score_mae": 1.6821590243557463,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 19.93253600085154,
+    "weight_label_change_fraction": 0.3455466413629832,
+    "macro_f1_agreement": 0.9123329307458118,
+    "exact_agreement": 0.92018779342723,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.07981220657276995,
+    "score_mae": 1.2773740901032358,
+    "balanced_recall": 0.9089290097891576,
+    "recall": {
+      "Low": 0.954248366013072,
+      "Mid low": 0.900709219858156,
+      "Mid": 0.9483870967741935,
+      "Mid high": 0.7948717948717948,
+      "High": 0.9464285714285714
+    },
+    "confusion_matrix": [
+      [
+        146,
+        7,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        127,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        147,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        62,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        106
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_acceptable",
+    "model": "svm",
+    "participant_macro_f1": 0.7899574453548823,
+    "participant_score_mae": 1.9882757206788,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 17.481156003195792,
+    "weight_label_change_fraction": 0.32717571357916553,
+    "macro_f1_agreement": 0.8798550072682156,
+    "exact_agreement": 0.8888888888888888,
+    "within_one_level": 1.0,
+    "ordinal_mae": 0.1111111111111111,
+    "score_mae": 1.6697492449467806,
+    "balanced_recall": 0.8779556163665332,
+    "recall": {
+      "Low": 0.9738562091503268,
+      "Mid low": 0.8156028368794326,
+      "Mid": 0.9354838709677419,
+      "Mid high": 0.8076923076923077,
+      "High": 0.8571428571428571
+    },
+    "confusion_matrix": [
+      [
+        149,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        21,
+        115,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        145,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        63,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        96
+      ]
+    ]
+  },
+  {
+    "dataset_id": "window25_step5",
+    "variant": "good_only",
+    "model": "svm",
+    "participant_macro_f1": 0.628592660240768,
+    "participant_score_mae": 4.039911676845772,
+    "test_participants": 5,
+    "test_windows": 639,
+    "mean_single_window_ms": 17.42653600173071,
+    "weight_label_change_fraction": 0.3394677836631711,
+    "macro_f1_agreement": 0.8075742893522729,
+    "exact_agreement": 0.8247261345852895,
+    "within_one_level": 0.9984350547730829,
+    "ordinal_mae": 0.17683881064162754,
+    "score_mae": 2.6916820394875107,
+    "balanced_recall": 0.8069791891731614,
+    "recall": {
+      "Low": 0.9215686274509803,
+      "Mid low": 0.7588652482269503,
+      "Mid": 0.9032258064516129,
+      "Mid high": 0.6923076923076923,
+      "High": 0.7589285714285714
+    },
+    "confusion_matrix": [
+      [
+        141,
+        11,
+        1,
+        0,
+        0
+      ],
+      [
+        21,
+        107,
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        140,
+        9,
+        0
+      ],
+      [
+        0,
+        0,
+        17,
+        54,
+        7
+      ],
+      [
+        0,
+        0,
+        0,
+        27,
+        85
+      ]
+    ]
+  }
+]

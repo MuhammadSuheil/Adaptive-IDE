@@ -1,0 +1,8 @@
+{
+  "windows": 4360,
+  "max_abs_diff_vs_sklearn": 0.0,
+  "single_window_api_diff": 0.0,
+  "in_sample_auc": 0.9379019827787956,
+  "note": "AUC in-sample model refit bukan ukuran kinerja; gunakan angka nested LOPO di SUMMARY.md.",
+  "sklearn": "1.7.2"
+}

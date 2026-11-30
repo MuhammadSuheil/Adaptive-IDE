@@ -1,0 +1,12 @@
+{
+  "windows_total": 2082,
+  "windows_poor": 389,
+  "poor_rate_nonoverload": 0.24675324675324675,
+  "poor_rate_overload": 0.08538163001293661,
+  "episodes_all_poor": 24,
+  "episodes_all_poor_overload": 2,
+  "zero_core_candidates": 198,
+  "zero_core_poor": 111,
+  "zero_fb_candidates": 425,
+  "zero_fb_poor": 173
+}

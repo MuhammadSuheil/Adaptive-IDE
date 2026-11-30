@@ -1,6 +1,20 @@
 # Model Cognitive Load
 
-## Batch-08: model final deteksi overload (batch terakhir)
+## Batch-09: klasifikasi bertingkat Zero Load → Overload / Non-Overload
+
+[Panduan batch-09](batch-09/README.md) · [Hasil](batch-09/SUMMARY.md) · [Riwayat ronde](batch-09/ROUNDS.md)
+
+- **Alur:**
+  - Tahap 0: gerbang kualitas (poor → tidak dinilai);
+  - Tahap 1: Zero Load vs bekerja, dengan Zero = fase pre_task / rest / rating / post_task dari v2 `all_data` 15 s;
+  - Tahap 2: model B8 tanpa perubahan.
+- **Konsep anomali notebook ANOMALY batch-01** (Isolation Forest / One-Class SVM) diuji sebagai pembanding Tahap 1.
+- **Tahap 1 (LogReg, normalisasi hybrid):** AUC per window 0,909 (one-class 0,82–0,85), nested LOPO 17 peserta.
+- **Sistem tiga kelas:** macro-F1 0,663, dibanding 0,419 untuk B8 saja. Recall Zero 0,80, Non-Overload 0,70, Overload 0,65.
+- **Harga:** B3 menangkap 18/23 overload (B8: 19/23), alarm palsu 13/103 (B8: 15/103).
+- **Gerbang Zero untuk IDE:** [batch-09/final_model/b9_zero_gate.json](batch-09/final_model/b9_zero_gate.json).
+
+## Batch-08: model final deteksi overload
 
 [Panduan batch-08](batch-08/README.md) · [Hasil](batch-08/SUMMARY.md) · [Diagnosis](batch-08/DIAGNOSIS.md) · [Riwayat ronde](batch-08/ROUNDS.md)
 

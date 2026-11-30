@@ -1,0 +1,316 @@
+dataset_id,variant,model,fold_id,held_out_participant_id,family,mae_increase
+window25_step5,good_only,svm,F001,Andrean,HRV,15.857190742143866
+window25_step5,good_only,svm,F001,Andrean,Blink,2.544155037259055
+window25_step5,good_only,svm,F001,Andrean,EAR,0.35795483978647225
+window25_step5,good_only,svm,F001,Andrean,Iris geometry,0.05819829723762293
+window25_step5,good_only,svm,F001,Andrean,Gaze,0.23403139252423774
+window25_step5,good_only,svm,F001,Andrean,Eye state,3.7742785655358566
+window25_step5,good_only,svm,F001,Andrean,Head context,0.00582563555822994
+window25_step5,good_only,random_forest,F001,Andrean,HRV,17.527851321499867
+window25_step5,good_only,random_forest,F001,Andrean,Blink,4.0864559242294325
+window25_step5,good_only,random_forest,F001,Andrean,EAR,0.0014857449731392098
+window25_step5,good_only,random_forest,F001,Andrean,Iris geometry,0.0012358785047256553
+window25_step5,good_only,random_forest,F001,Andrean,Gaze,0.000934260964191802
+window25_step5,good_only,random_forest,F001,Andrean,Eye state,5.330328197646178
+window25_step5,good_only,random_forest,F001,Andrean,Head context,0.005518898792643038
+window25_step5,good_only,gradient_boosting,F001,Andrean,HRV,17.75670998557469
+window25_step5,good_only,gradient_boosting,F001,Andrean,Blink,4.276746793970358
+window25_step5,good_only,gradient_boosting,F001,Andrean,EAR,0.013302886405551403
+window25_step5,good_only,gradient_boosting,F001,Andrean,Iris geometry,0.0023316264649356397
+window25_step5,good_only,gradient_boosting,F001,Andrean,Gaze,-0.00799963581657894
+window25_step5,good_only,gradient_boosting,F001,Andrean,Eye state,5.608996819899403
+window25_step5,good_only,gradient_boosting,F001,Andrean,Head context,0.004853042388399786
+window25_step5,good_acceptable,svm,F001,Andrean,HRV,16.937670059206216
+window25_step5,good_acceptable,svm,F001,Andrean,Blink,3.355967271902717
+window25_step5,good_acceptable,svm,F001,Andrean,EAR,0.2076712976338062
+window25_step5,good_acceptable,svm,F001,Andrean,Iris geometry,0.05305102817454547
+window25_step5,good_acceptable,svm,F001,Andrean,Gaze,0.111897009256872
+window25_step5,good_acceptable,svm,F001,Andrean,Eye state,4.576697998612637
+window25_step5,good_acceptable,svm,F001,Andrean,Head context,-0.01533071133805867
+window25_step5,good_acceptable,random_forest,F001,Andrean,HRV,18.060573681804875
+window25_step5,good_acceptable,random_forest,F001,Andrean,Blink,4.635693935437703
+window25_step5,good_acceptable,random_forest,F001,Andrean,EAR,-0.0004650503380790594
+window25_step5,good_acceptable,random_forest,F001,Andrean,Iris geometry,6.906711530197303e-05
+window25_step5,good_acceptable,random_forest,F001,Andrean,Gaze,0.0006922598705642047
+window25_step5,good_acceptable,random_forest,F001,Andrean,Eye state,5.831457178552701
+window25_step5,good_acceptable,random_forest,F001,Andrean,Head context,0.00029954273615434107
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,HRV,17.907156514163006
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,Blink,4.43280001708019
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,EAR,0.017524558806608748
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,Iris geometry,0.00029489806618127057
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,Gaze,-0.00032269669600393236
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,Eye state,5.7179913415780055
+window25_step5,good_acceptable,gradient_boosting,F001,Andrean,Head context,-0.0003426473837201405
+window25_step5,all_data,svm,F001,Andrean,HRV,17.328272127233355
+window25_step5,all_data,svm,F001,Andrean,Blink,4.242693854023653
+window25_step5,all_data,svm,F001,Andrean,EAR,-0.015683451216032613
+window25_step5,all_data,svm,F001,Andrean,Iris geometry,0.0024555768081454175
+window25_step5,all_data,svm,F001,Andrean,Gaze,0.02224490580294669
+window25_step5,all_data,svm,F001,Andrean,Eye state,5.114073579505801
+window25_step5,all_data,svm,F001,Andrean,Head context,-0.020330675594212127
+window25_step5,all_data,random_forest,F001,Andrean,HRV,18.10226568016351
+window25_step5,all_data,random_forest,F001,Andrean,Blink,4.661498393173648
+window25_step5,all_data,random_forest,F001,Andrean,EAR,8.818734367446272e-05
+window25_step5,all_data,random_forest,F001,Andrean,Iris geometry,-0.00011757799776634705
+window25_step5,all_data,random_forest,F001,Andrean,Gaze,-0.00022986156277254172
+window25_step5,all_data,random_forest,F001,Andrean,Eye state,5.896306655117122
+window25_step5,all_data,random_forest,F001,Andrean,Head context,0.0004784158836460041
+window25_step5,all_data,gradient_boosting,F001,Andrean,HRV,17.94285394199908
+window25_step5,all_data,gradient_boosting,F001,Andrean,Blink,4.5156547181311995
+window25_step5,all_data,gradient_boosting,F001,Andrean,EAR,0.0012117899147371842
+window25_step5,all_data,gradient_boosting,F001,Andrean,Iris geometry,0.00011996237609847767
+window25_step5,all_data,gradient_boosting,F001,Andrean,Gaze,0.0007308571600684969
+window25_step5,all_data,gradient_boosting,F001,Andrean,Eye state,5.779059786332873
+window25_step5,all_data,gradient_boosting,F001,Andrean,Head context,0.0006609481587221041
+window25_step5,good_only,svm,F005,Fabian,HRV,12.28089577720568
+window25_step5,good_only,svm,F005,Fabian,Blink,3.180909155490319
+window25_step5,good_only,svm,F005,Fabian,EAR,0.30537397189714904
+window25_step5,good_only,svm,F005,Fabian,Iris geometry,0.05517552829906832
+window25_step5,good_only,svm,F005,Fabian,Gaze,0.01331296169519273
+window25_step5,good_only,svm,F005,Fabian,Eye state,2.768133766955702
+window25_step5,good_only,svm,F005,Fabian,Head context,-0.02615764260904137
+window25_step5,good_only,random_forest,F005,Fabian,HRV,13.064280156833235
+window25_step5,good_only,random_forest,F005,Fabian,Blink,4.759500406804113
+window25_step5,good_only,random_forest,F005,Fabian,EAR,0.0024014893036341523
+window25_step5,good_only,random_forest,F005,Fabian,Iris geometry,-0.0009077159562882834
+window25_step5,good_only,random_forest,F005,Fabian,Gaze,0.0034547006972412606
+window25_step5,good_only,random_forest,F005,Fabian,Eye state,4.159061387711845
+window25_step5,good_only,random_forest,F005,Fabian,Head context,-0.003498335418119558
+window25_step5,good_only,gradient_boosting,F005,Fabian,HRV,13.06771974731254
+window25_step5,good_only,gradient_boosting,F005,Fabian,Blink,4.866466394517572
+window25_step5,good_only,gradient_boosting,F005,Fabian,EAR,0.016089498103581974
+window25_step5,good_only,gradient_boosting,F005,Fabian,Iris geometry,2.9285245377190055e-05
+window25_step5,good_only,gradient_boosting,F005,Fabian,Gaze,-0.0010785364280981498
+window25_step5,good_only,gradient_boosting,F005,Fabian,Eye state,4.265477198151205
+window25_step5,good_only,gradient_boosting,F005,Fabian,Head context,-0.004017899606901891
+window25_step5,good_acceptable,svm,F005,Fabian,HRV,12.933232401263504
+window25_step5,good_acceptable,svm,F005,Fabian,Blink,4.150073072199404
+window25_step5,good_acceptable,svm,F005,Fabian,EAR,0.3296294536733494
+window25_step5,good_acceptable,svm,F005,Fabian,Iris geometry,0.039476611425122744
+window25_step5,good_acceptable,svm,F005,Fabian,Gaze,0.10151388586481784
+window25_step5,good_acceptable,svm,F005,Fabian,Eye state,3.681705848629747
+window25_step5,good_acceptable,svm,F005,Fabian,Head context,0.022757480062970514
+window25_step5,good_acceptable,random_forest,F005,Fabian,HRV,13.324487941805202
+window25_step5,good_acceptable,random_forest,F005,Fabian,Blink,5.171194669884247
+window25_step5,good_acceptable,random_forest,F005,Fabian,EAR,-0.0009521944864699696
+window25_step5,good_acceptable,random_forest,F005,Fabian,Iris geometry,-0.000809754757619463
+window25_step5,good_acceptable,random_forest,F005,Fabian,Gaze,0.0009691124541099244
+window25_step5,good_acceptable,random_forest,F005,Fabian,Eye state,4.417036080893774
+window25_step5,good_acceptable,random_forest,F005,Fabian,Head context,-0.00022535082413474572
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,HRV,13.181534155673008
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,Blink,4.954024139685269
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,EAR,0.028383675929498253
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,Iris geometry,-0.0010433906477300507
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,Gaze,0.0011426545176316065
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,Eye state,4.2674169034755325
+window25_step5,good_acceptable,gradient_boosting,F005,Fabian,Head context,0.0001707692882529551
+window25_step5,all_data,svm,F005,Fabian,HRV,12.887477783607464
+window25_step5,all_data,svm,F005,Fabian,Blink,4.624286295728122
+window25_step5,all_data,svm,F005,Fabian,EAR,0.0826798951728304
+window25_step5,all_data,svm,F005,Fabian,Iris geometry,0.0005532954926268004
+window25_step5,all_data,svm,F005,Fabian,Gaze,0.07305243344972912
+window25_step5,all_data,svm,F005,Fabian,Eye state,3.7823095949103127
+window25_step5,all_data,svm,F005,Fabian,Head context,-0.026572340294155266
+window25_step5,all_data,random_forest,F005,Fabian,HRV,13.376651901685705
+window25_step5,all_data,random_forest,F005,Fabian,Blink,5.237060185509427
+window25_step5,all_data,random_forest,F005,Fabian,EAR,-0.00042156979250672355
+window25_step5,all_data,random_forest,F005,Fabian,Iris geometry,-0.00016800189758411216
+window25_step5,all_data,random_forest,F005,Fabian,Gaze,1.170857684212647e-05
+window25_step5,all_data,random_forest,F005,Fabian,Eye state,4.474135612810344
+window25_step5,all_data,random_forest,F005,Fabian,Head context,-0.00030754870179897087
+window25_step5,all_data,gradient_boosting,F005,Fabian,HRV,13.197271696046025
+window25_step5,all_data,gradient_boosting,F005,Fabian,Blink,5.024119940102694
+window25_step5,all_data,gradient_boosting,F005,Fabian,EAR,-0.0014257789871231867
+window25_step5,all_data,gradient_boosting,F005,Fabian,Iris geometry,-0.00056495107919081
+window25_step5,all_data,gradient_boosting,F005,Fabian,Gaze,8.199021777022253e-05
+window25_step5,all_data,gradient_boosting,F005,Fabian,Eye state,4.316376683937062
+window25_step5,all_data,gradient_boosting,F005,Fabian,Head context,0.00026647025472674907
+window25_step5,good_only,svm,F006,faqih,HRV,14.602837473662623
+window25_step5,good_only,svm,F006,faqih,Blink,0.836825502707312
+window25_step5,good_only,svm,F006,faqih,EAR,0.18481757996551332
+window25_step5,good_only,svm,F006,faqih,Iris geometry,0.0018023053487548069
+window25_step5,good_only,svm,F006,faqih,Gaze,-0.040197314037675014
+window25_step5,good_only,svm,F006,faqih,Eye state,1.1898754970805718
+window25_step5,good_only,svm,F006,faqih,Head context,-0.06860053788069376
+window25_step5,good_only,random_forest,F006,faqih,HRV,17.662183936095563
+window25_step5,good_only,random_forest,F006,faqih,Blink,3.9590611299213774
+window25_step5,good_only,random_forest,F006,faqih,EAR,0.06159310141572812
+window25_step5,good_only,random_forest,F006,faqih,Iris geometry,-0.007316013456161841
+window25_step5,good_only,random_forest,F006,faqih,Gaze,0.003977724539475942
+window25_step5,good_only,random_forest,F006,faqih,Eye state,5.019051874828295
+window25_step5,good_only,random_forest,F006,faqih,Head context,0.0027906721351498667
+window25_step5,good_only,gradient_boosting,F006,faqih,HRV,17.568208132319963
+window25_step5,good_only,gradient_boosting,F006,faqih,Blink,4.096111331355243
+window25_step5,good_only,gradient_boosting,F006,faqih,EAR,0.04574955213448887
+window25_step5,good_only,gradient_boosting,F006,faqih,Iris geometry,-0.01686505517653399
+window25_step5,good_only,gradient_boosting,F006,faqih,Gaze,-0.036544856549115844
+window25_step5,good_only,gradient_boosting,F006,faqih,Eye state,5.117059073724993
+window25_step5,good_only,gradient_boosting,F006,faqih,Head context,-0.0020792540752978908
+window25_step5,good_acceptable,svm,F006,faqih,HRV,15.193714906318604
+window25_step5,good_acceptable,svm,F006,faqih,Blink,2.103926949680155
+window25_step5,good_acceptable,svm,F006,faqih,EAR,0.14759823890229207
+window25_step5,good_acceptable,svm,F006,faqih,Iris geometry,-0.022552321518590396
+window25_step5,good_acceptable,svm,F006,faqih,Gaze,-0.20260716128565961
+window25_step5,good_acceptable,svm,F006,faqih,Eye state,1.9741089039074424
+window25_step5,good_acceptable,svm,F006,faqih,Head context,-0.12526463805828625
+window25_step5,good_acceptable,random_forest,F006,faqih,HRV,17.984759721918554
+window25_step5,good_acceptable,random_forest,F006,faqih,Blink,4.496262644111769
+window25_step5,good_acceptable,random_forest,F006,faqih,EAR,0.013060720672678688
+window25_step5,good_acceptable,random_forest,F006,faqih,Iris geometry,0.0018215220259841514
+window25_step5,good_acceptable,random_forest,F006,faqih,Gaze,0.0022734781329254625
+window25_step5,good_acceptable,random_forest,F006,faqih,Eye state,5.258355825700293
+window25_step5,good_acceptable,random_forest,F006,faqih,Head context,0.00032075925538928757
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,HRV,17.86604317448064
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,Blink,4.461288007632219
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,EAR,0.01183237551053338
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,Iris geometry,-1.5771120722189263e-05
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,Gaze,-0.0034079230911600775
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,Eye state,5.204225963469535
+window25_step5,good_acceptable,gradient_boosting,F006,faqih,Head context,-0.0037644578588917157
+window25_step5,all_data,svm,F006,faqih,HRV,16.475776870376443
+window25_step5,all_data,svm,F006,faqih,Blink,2.7555292232797144
+window25_step5,all_data,svm,F006,faqih,EAR,0.11161640128437744
+window25_step5,all_data,svm,F006,faqih,Iris geometry,0.012562114773265076
+window25_step5,all_data,svm,F006,faqih,Gaze,0.011859567368094867
+window25_step5,all_data,svm,F006,faqih,Eye state,2.815146735478793
+window25_step5,all_data,svm,F006,faqih,Head context,0.04668507613328465
+window25_step5,all_data,random_forest,F006,faqih,HRV,18.100748745881372
+window25_step5,all_data,random_forest,F006,faqih,Blink,4.754972876652892
+window25_step5,all_data,random_forest,F006,faqih,EAR,0.0006003109522346011
+window25_step5,all_data,random_forest,F006,faqih,Iris geometry,-0.00014337276620802567
+window25_step5,all_data,random_forest,F006,faqih,Gaze,0.000990970609729351
+window25_step5,all_data,random_forest,F006,faqih,Eye state,5.390008333118839
+window25_step5,all_data,random_forest,F006,faqih,Head context,-0.001687045763670211
+window25_step5,all_data,gradient_boosting,F006,faqih,HRV,17.945650168472834
+window25_step5,all_data,gradient_boosting,F006,faqih,Blink,4.567689342238392
+window25_step5,all_data,gradient_boosting,F006,faqih,EAR,0.0013532254551611538
+window25_step5,all_data,gradient_boosting,F006,faqih,Iris geometry,-2.4717611400798534e-05
+window25_step5,all_data,gradient_boosting,F006,faqih,Gaze,-0.0009676049619878798
+window25_step5,all_data,gradient_boosting,F006,faqih,Eye state,5.238578320746863
+window25_step5,all_data,gradient_boosting,F006,faqih,Head context,0.0021480946540716472
+window25_step5,good_only,svm,F007,ikhsan,HRV,11.02971880862421
+window25_step5,good_only,svm,F007,ikhsan,Blink,-0.3341501851056779
+window25_step5,good_only,svm,F007,ikhsan,EAR,0.08437432545257699
+window25_step5,good_only,svm,F007,ikhsan,Iris geometry,-0.057762232914247015
+window25_step5,good_only,svm,F007,ikhsan,Gaze,-0.3577217844979339
+window25_step5,good_only,svm,F007,ikhsan,Eye state,-0.05794229529522207
+window25_step5,good_only,svm,F007,ikhsan,Head context,-0.0811347221867879
+window25_step5,good_only,random_forest,F007,ikhsan,HRV,15.692457554709586
+window25_step5,good_only,random_forest,F007,ikhsan,Blink,0.6475452394156873
+window25_step5,good_only,random_forest,F007,ikhsan,EAR,-0.028721592732149137
+window25_step5,good_only,random_forest,F007,ikhsan,Iris geometry,0.013133269244607856
+window25_step5,good_only,random_forest,F007,ikhsan,Gaze,0.03444249863985194
+window25_step5,good_only,random_forest,F007,ikhsan,Eye state,-0.005994608058205915
+window25_step5,good_only,random_forest,F007,ikhsan,Head context,-0.012007417153498437
+window25_step5,good_only,gradient_boosting,F007,ikhsan,HRV,16.08677367361062
+window25_step5,good_only,gradient_boosting,F007,ikhsan,Blink,0.7962239838210815
+window25_step5,good_only,gradient_boosting,F007,ikhsan,EAR,0.02980211791231291
+window25_step5,good_only,gradient_boosting,F007,ikhsan,Iris geometry,-0.0023435957364279503
+window25_step5,good_only,gradient_boosting,F007,ikhsan,Gaze,0.005702862100742889
+window25_step5,good_only,gradient_boosting,F007,ikhsan,Eye state,0.0016614924481277438
+window25_step5,good_only,gradient_boosting,F007,ikhsan,Head context,-0.006113151858125221
+window25_step5,good_acceptable,svm,F007,ikhsan,HRV,15.474100373755325
+window25_step5,good_acceptable,svm,F007,ikhsan,Blink,1.3653856042444934
+window25_step5,good_acceptable,svm,F007,ikhsan,EAR,-0.08599242254182367
+window25_step5,good_acceptable,svm,F007,ikhsan,Iris geometry,-0.09365256253262633
+window25_step5,good_acceptable,svm,F007,ikhsan,Gaze,0.14096286942465186
+window25_step5,good_acceptable,svm,F007,ikhsan,Eye state,-0.2495522118672672
+window25_step5,good_acceptable,svm,F007,ikhsan,Head context,-0.11428236494940336
+window25_step5,good_acceptable,random_forest,F007,ikhsan,HRV,17.37649269690777
+window25_step5,good_acceptable,random_forest,F007,ikhsan,Blink,1.8872356744756862
+window25_step5,good_acceptable,random_forest,F007,ikhsan,EAR,7.5382838697138355e-06
+window25_step5,good_acceptable,random_forest,F007,ikhsan,Iris geometry,-5.4996482424724456e-05
+window25_step5,good_acceptable,random_forest,F007,ikhsan,Gaze,-0.0014522674518082299
+window25_step5,good_acceptable,random_forest,F007,ikhsan,Eye state,0.008402709370510693
+window25_step5,good_acceptable,random_forest,F007,ikhsan,Head context,0.00032454993436138957
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,HRV,17.29869316464939
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,Blink,1.845913341867922
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,EAR,-7.650236591846826e-05
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,Iris geometry,-7.65023659189031e-05
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,Gaze,-0.0006360565302417354
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,Eye state,0.0028150377636513985
+window25_step5,good_acceptable,gradient_boosting,F007,ikhsan,Head context,0.0
+window25_step5,all_data,svm,F007,ikhsan,HRV,14.901260033893527
+window25_step5,all_data,svm,F007,ikhsan,Blink,1.4672146521284393
+window25_step5,all_data,svm,F007,ikhsan,EAR,0.10037235300265983
+window25_step5,all_data,svm,F007,ikhsan,Iris geometry,-0.03799444627548976
+window25_step5,all_data,svm,F007,ikhsan,Gaze,0.3556188353205356
+window25_step5,all_data,svm,F007,ikhsan,Eye state,-0.14392508755670352
+window25_step5,all_data,svm,F007,ikhsan,Head context,-0.2698714185010451
+window25_step5,all_data,random_forest,F007,ikhsan,HRV,17.386736516739987
+window25_step5,all_data,random_forest,F007,ikhsan,Blink,1.8941950441907398
+window25_step5,all_data,random_forest,F007,ikhsan,EAR,0.00023828199179261092
+window25_step5,all_data,random_forest,F007,ikhsan,Iris geometry,-0.00019981085145300698
+window25_step5,all_data,random_forest,F007,ikhsan,Gaze,0.00043099657866076113
+window25_step5,all_data,random_forest,F007,ikhsan,Eye state,0.01253228975344004
+window25_step5,all_data,random_forest,F007,ikhsan,Head context,0.0008277410746232427
+window25_step5,all_data,gradient_boosting,F007,ikhsan,HRV,17.283173951664924
+window25_step5,all_data,gradient_boosting,F007,ikhsan,Blink,1.811387698224222
+window25_step5,all_data,gradient_boosting,F007,ikhsan,EAR,0.0002328763337804037
+window25_step5,all_data,gradient_boosting,F007,ikhsan,Iris geometry,0.0
+window25_step5,all_data,gradient_boosting,F007,ikhsan,Gaze,-3.234841556125356e-05
+window25_step5,all_data,gradient_boosting,F007,ikhsan,Eye state,0.006533810201627253
+window25_step5,all_data,gradient_boosting,F007,ikhsan,Head context,0.0
+window25_step5,good_only,svm,F009,kaka,HRV,4.007441401933597
+window25_step5,good_only,svm,F009,kaka,Blink,0.13258049822727536
+window25_step5,good_only,svm,F009,kaka,EAR,-0.05043384576553015
+window25_step5,good_only,svm,F009,kaka,Iris geometry,0.09300288291014613
+window25_step5,good_only,svm,F009,kaka,Gaze,0.0020316941055291693
+window25_step5,good_only,svm,F009,kaka,Eye state,0.21956347458910397
+window25_step5,good_only,svm,F009,kaka,Head context,-0.13096252296208752
+window25_step5,good_only,random_forest,F009,kaka,HRV,13.267907406451933
+window25_step5,good_only,random_forest,F009,kaka,Blink,4.53233574198893
+window25_step5,good_only,random_forest,F009,kaka,EAR,0.041258661578377875
+window25_step5,good_only,random_forest,F009,kaka,Iris geometry,0.009193024662307462
+window25_step5,good_only,random_forest,F009,kaka,Gaze,0.01102263363963433
+window25_step5,good_only,random_forest,F009,kaka,Eye state,3.774002358567641
+window25_step5,good_only,random_forest,F009,kaka,Head context,0.008779575126906783
+window25_step5,good_only,gradient_boosting,F009,kaka,HRV,13.457391572583854
+window25_step5,good_only,gradient_boosting,F009,kaka,Blink,4.762683313512138
+window25_step5,good_only,gradient_boosting,F009,kaka,EAR,0.10445485913543913
+window25_step5,good_only,gradient_boosting,F009,kaka,Iris geometry,0.0013963086894975458
+window25_step5,good_only,gradient_boosting,F009,kaka,Gaze,0.011317704055842981
+window25_step5,good_only,gradient_boosting,F009,kaka,Eye state,3.7906725485301442
+window25_step5,good_only,gradient_boosting,F009,kaka,Head context,-0.006738223501834358
+window25_step5,good_acceptable,svm,F009,kaka,HRV,12.104005224308734
+window25_step5,good_acceptable,svm,F009,kaka,Blink,3.093057597002268
+window25_step5,good_acceptable,svm,F009,kaka,EAR,0.053742358027809356
+window25_step5,good_acceptable,svm,F009,kaka,Iris geometry,0.1322709854912333
+window25_step5,good_acceptable,svm,F009,kaka,Gaze,-0.08764998477568775
+window25_step5,good_acceptable,svm,F009,kaka,Eye state,2.3500292215761758
+window25_step5,good_acceptable,svm,F009,kaka,Head context,-0.2500941969018575
+window25_step5,good_acceptable,random_forest,F009,kaka,HRV,13.997804012634907
+window25_step5,good_acceptable,random_forest,F009,kaka,Blink,5.839800825031534
+window25_step5,good_acceptable,random_forest,F009,kaka,EAR,0.0021161993518370725
+window25_step5,good_acceptable,random_forest,F009,kaka,Iris geometry,-0.0005977518544660332
+window25_step5,good_acceptable,random_forest,F009,kaka,Gaze,0.002848922930700807
+window25_step5,good_acceptable,random_forest,F009,kaka,Eye state,4.394334427491292
+window25_step5,good_acceptable,random_forest,F009,kaka,Head context,0.004156757612466644
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,HRV,13.777663165043228
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,Blink,5.65027437425807
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,EAR,0.020636663372060993
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,Iris geometry,0.0010211956797725648
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,Gaze,-0.006186934890416292
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,Eye state,4.20087218130696
+window25_step5,good_acceptable,gradient_boosting,F009,kaka,Head context,-0.017233421408922183
+window25_step5,all_data,svm,F009,kaka,HRV,12.295284701286484
+window25_step5,all_data,svm,F009,kaka,Blink,3.712013310734656
+window25_step5,all_data,svm,F009,kaka,EAR,0.04781879423069335
+window25_step5,all_data,svm,F009,kaka,Iris geometry,0.08282850946470706
+window25_step5,all_data,svm,F009,kaka,Gaze,-0.16003592027938315
+window25_step5,all_data,svm,F009,kaka,Eye state,2.4743367984467297
+window25_step5,all_data,svm,F009,kaka,Head context,-0.24485501550554112
+window25_step5,all_data,random_forest,F009,kaka,HRV,14.038727126089121
+window25_step5,all_data,random_forest,F009,kaka,Blink,5.857170819160644
+window25_step5,all_data,random_forest,F009,kaka,EAR,0.00014758464293805154
+window25_step5,all_data,random_forest,F009,kaka,Iris geometry,0.0007127533737990253
+window25_step5,all_data,random_forest,F009,kaka,Gaze,0.0006938803765149335
+window25_step5,all_data,random_forest,F009,kaka,Eye state,4.437480034436511
+window25_step5,all_data,random_forest,F009,kaka,Head context,-0.0019694316373496438
+window25_step5,all_data,gradient_boosting,F009,kaka,HRV,13.848061795816543
+window25_step5,all_data,gradient_boosting,F009,kaka,Blink,5.69931297104673
+window25_step5,all_data,gradient_boosting,F009,kaka,EAR,0.0010663762647199853
+window25_step5,all_data,gradient_boosting,F009,kaka,Iris geometry,-0.0007445617063982687
+window25_step5,all_data,gradient_boosting,F009,kaka,Gaze,-0.00037290118839986935
+window25_step5,all_data,gradient_boosting,F009,kaka,Eye state,4.281939426131717
+window25_step5,all_data,gradient_boosting,F009,kaka,Head context,-0.0006713099544106519

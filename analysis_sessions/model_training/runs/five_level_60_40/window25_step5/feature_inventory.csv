@@ -1,0 +1,27 @@
+family,column,role
+HRV,rmssd_ms,HRV predictor
+HRV,sdnn_ms,HRV predictor
+HRV,rmssd_baseline_ratio,HRV predictor
+Blink,blink_count,Eye predictor
+Blink,blink_rate_per_minute,Eye predictor
+EAR,ear_left_mean,Eye predictor
+EAR,ear_left_std,Eye predictor
+EAR,ear_right_mean,Eye predictor
+EAR,ear_right_std,Eye predictor
+Iris geometry,iris_size_estimate_mean,Eye predictor
+Iris geometry,iris_size_estimate_std,Eye predictor
+Iris geometry,iris_size_delta_mean,Eye predictor
+Iris geometry,iris_size_delta_std,Eye predictor
+Gaze,gaze_x_norm_mean,Eye predictor
+Gaze,gaze_x_norm_std,Eye predictor
+Gaze,gaze_y_norm_mean,Eye predictor
+Gaze,gaze_y_norm_std,Eye predictor
+Eye state,eye_state_fixation_ratio,Eye predictor
+Eye state,eye_state_saccade_ratio,Eye predictor
+Eye state,eye_state_transition_ratio,Eye predictor
+Head context,head_pitch_mean,Eye context predictor
+Head context,head_pitch_std,Eye context predictor
+Head context,head_yaw_mean,Eye context predictor
+Head context,head_yaw_std,Eye context predictor
+Signal quality,eye_state_unclassified_ratio,Diagnostic only; excluded from prediction
+Signal quality,eye_state_other_ratio,Diagnostic only; excluded from prediction

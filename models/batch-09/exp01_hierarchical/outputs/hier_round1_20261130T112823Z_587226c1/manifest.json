@@ -1,0 +1,84 @@
+{
+  "experiment": "batch09_hierarchical",
+  "round": "round1",
+  "inputs": {
+    "v4/window_15s_step_5s/good_acceptable.csv": "6c2febb856e5986e2d9f76b64c0757b3476547bdcf42ccfcff1f02a3b69c2c79",
+    "v4/window_15s_step_5s/window_assignments.csv": "aeb41a5a730548039fd40caf1bd040ecbd11099cffe209bb7d27e01159ad96be",
+    "v4/episode_ratings.csv": "9f7ab8997fe84549e222c82f4ae0c968b07e13d53464da48444d383138aef686",
+    "v2/window_15s_step_5s/all_data.csv": "3480d6c1d091af14a9f27651e8ed8fae65954fa1374eea7385678fd3abff8791"
+  },
+  "history_windows_ge3_rate": 0.9695027624309392,
+  "b8_run": "nested_round3_20261127T031955Z_8703732e",
+  "primary": {
+    "track": "SUP",
+    "zero_def": "zcore",
+    "policy": "youden"
+  },
+  "zero_defs": {
+    "zcore": "pre_task + rest + rating + post_task (tanpa feedback)",
+    "zfb": "zcore + feedback"
+  },
+  "stage1_tracks": {
+    "SUP": [
+      "model=logreg|norm=global|features=core9|C=0.1",
+      "model=logreg|norm=global|features=core9|C=1.0",
+      "model=logreg|norm=global|features=core9_head4|C=0.1",
+      "model=logreg|norm=global|features=core9_head4|C=1.0"
+    ],
+    "IF": [
+      "model=iforest|norm=global|features=core9",
+      "model=iforest|norm=global|features=core9_head4"
+    ],
+    "OCSVM": [
+      "model=ocsvm|norm=global|features=core9|nu=0.1",
+      "model=ocsvm|norm=global|features=core9|nu=0.25",
+      "model=ocsvm|norm=global|features=core9_head4|nu=0.1",
+      "model=ocsvm|norm=global|features=core9_head4|nu=0.25"
+    ]
+  },
+  "stage1_policies": [
+    "youden",
+    "fpr10"
+  ],
+  "unit_zero_fraction": 0.5,
+  "verification": {
+    "stage2_window_max_abs_diff": 2.0192302552235475e-09,
+    "A_ens_prob_max_abs_diff": 1.7207207880787223e-11,
+    "B3_prob_max_abs_diff": 3.092809341964653e-11
+  },
+  "bootstrap_ci": {
+    "stage1_auc": {
+      "lo": 0.6671371748171891,
+      "hi": 0.9222457265249651,
+      "p_le_0": 0.0,
+      "n": 2000
+    },
+    "macro_f1": {
+      "lo": 0.49218108903008684,
+      "hi": 0.731596770646672,
+      "p_le_0": 0.0,
+      "n": 2000
+    },
+    "recall_zero": {
+      "lo": 0.625,
+      "hi": 0.9375,
+      "p_le_0": 0.0,
+      "n": 2000
+    },
+    "delta_macro_f1_vs_B8": {
+      "lo": 0.10142297845472008,
+      "hi": 0.3000191032300896,
+      "p_le_0": 0.0,
+      "n": 2000
+    }
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "sklearn": "1.7.2"
+  },
+  "runtime_s": 98.943083
+}

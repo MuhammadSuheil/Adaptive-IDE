@@ -1,0 +1,10 @@
+feature,coef_std
+ear_right_std,1.3525846398369816
+iris_size_estimate_std,1.1684879059459894
+ear_left_mean,-1.096700476620931
+blink_rate_per_minute,-0.8250904847183067
+iris_size_estimate_mean,0.7146455106961793
+sdnn_ms,0.706311433615007
+ear_right_mean,0.4582359894707174
+rmssd_ms,0.4115854048231061
+ear_left_std,-0.37267939493726426
